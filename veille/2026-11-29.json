@@ -1,0 +1,50 @@
+{
+  "genere_le": "2026-11-29",
+  "periode": {
+    "du": "2026-11-16",
+    "au": "2026-11-29"
+  },
+  "synthese": "Quinzaine marquée par la protection des données des élèves face à l'IA : l'Assemblée mondiale pour la protection de la vie privée a adopté une résolution sur l'IA dans l'éducation, avec onze principes et un modèle de charte pour les établissements, présentée par la CNIL. La CNIL et le Groupe VYV publient aussi un livret sur les usages de l'IA conversationnelle par les 11-25 ans. Côté européen, la Commission lance une consultation sur le modèle d'analyse d'impact sur les droits fondamentaux prévu par l'AI Act et un consortium européen dédié à l'infrastructure numérique de l'éducation.",
+  "items": [
+    {
+      "titre": "IA et éducation : une résolution mondiale pour la protection des données",
+      "source": "CNIL",
+      "url": "https://www.cnil.fr/fr/gpa-ia-education",
+      "date": "2026-11-20",
+      "categorie": "education",
+      "resume": "L'Assemblée mondiale pour la protection de la vie privée a adopté une résolution sur l'IA dans le secteur de l'éducation, préparée par le groupe de travail que préside la CNIL. Elle fixe onze principes et propose en annexe un modèle de charte d'utilisation de l'IA pour les établissements scolaires."
+    },
+    {
+      "titre": "« La Voix des jeunesses » : la CNIL et le Groupe VYV éclairent les usages de l'IA conversationnelle",
+      "source": "CNIL",
+      "url": "https://cnil.fr/fr/ia-conversationnelle-la-voix-des-jeunesses",
+      "date": "2026-11-18",
+      "categorie": "education",
+      "resume": "Livret croisant enquête européenne, témoignages et regards d'experts (psychiatrie, neurosciences, éducation) sur les usages de l'IA conversationnelle par les 11-25 ans. En France, près d'un jeune interrogé sur deux déclare utiliser l'IA pour parler de sujets intimes."
+    },
+    {
+      "titre": "Consultation sur le projet de modèle d'analyse d'impact sur les droits fondamentaux (AI Act, article 27)",
+      "source": "Commission européenne",
+      "url": "https://digital-strategy.ec.europa.eu/fr/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act",
+      "date": "2026-11-16",
+      "categorie": "reglementation",
+      "resume": "Le Bureau de l'IA, avec l'Agence des droits fondamentaux de l'UE, soumet à consultation jusqu'au 15 janvier 2027 un modèle de questionnaire et une note explicative. Ils concernent certains déployeurs de systèmes d'IA à haut risque, dont ceux du domaine de l'éducation."
+    },
+    {
+      "titre": "Lancement du consortium européen pour l'infrastructure numérique de l'éducation (EDU-EDIC)",
+      "source": "Commission européenne",
+      "url": "https://digital-skills-jobs.europa.eu/en/latest/events/launch-european-digital-infrastructure-consortium-education",
+      "date": "2026-11-20",
+      "categorie": "education",
+      "resume": "La Commission et les États membres fondateurs ont lancé officiellement l'EDU-EDIC, créé par décision d'exécution du 3 novembre 2026, pour renforcer la coopération européenne sur l'éducation numérique. Page disponible en anglais."
+    },
+    {
+      "titre": "Décibels #8 — « Qui tient la partition ? La création à l'épreuve de l'IA »",
+      "source": "Conseil de l'intelligence artificielle et du numérique",
+      "url": "https://www.conseil-ia-numerique.fr/",
+      "date": "2026-11-19",
+      "categorie": "ia-generale",
+      "resume": "Nouvelle lettre d'information du Conseil, consacrée aux effets de l'IA sur la création, avec un dossier thématique, un entretien et un agenda."
+    }
+  ]
+}
