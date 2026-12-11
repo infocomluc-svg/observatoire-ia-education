@@ -231,6 +231,42 @@
       "rubrique": "ENT, News en bref",
       "collecte": "chrome",
       "nouveau_depuis_derniere_collecte": false
+    },
+    {
+      "source": "creg",
+      "nom_source": "CREG – académie de Versailles",
+      "priorite": 1,
+      "titre": "L'intelligence artificielle dans les TPE et PME : son utilisation se généralise",
+      "url": "https://creg.ac-versailles.fr/l-utilisation-de-l-intelligence-artificielle-se-generalise-dans-les-tpe-et-pme-2326",
+      "date": "2026-11-23",
+      "resume": "Le baromètre annuel de France Num (DGE), mené auprès de 9 000 TPE et PME, montre la généralisation du numérique en 2026 : adoption de l'IA, passage à la facturation électronique et cybersécurité devenue un enjeu majeur.",
+      "rubrique": "Management",
+      "collecte": "chrome",
+      "nouveau_depuis_derniere_collecte": true
+    },
+    {
+      "source": "drane-lille",
+      "nom_source": "DRANE de Lille",
+      "priorite": 2,
+      "titre": "Découvrez le calendrier numérique à gratter",
+      "url": "https://dane.site.ac-lille.fr/2026/11/30/decouvrez-le-calendrier-numerique-a-gratter/",
+      "date": "2026-11-30",
+      "resume": "Calendrier de l'Avent de la DRANE Hauts-de-France : du 1er au 24 décembre, un outil libre et gratuit de la Forge des communs numériques éducatifs par jour, dont des outils pour éduquer à l'IA et créer son propre agent conversationnel.",
+      "rubrique": "A la une",
+      "collecte": "chrome",
+      "nouveau_depuis_derniere_collecte": true
+    },
+    {
+      "source": "drane-lille",
+      "nom_source": "DRANE de Lille",
+      "priorite": 2,
+      "titre": "Salon Robotik 2026 : une immersion au cœur des innovations pédagogiques et technologiques",
+      "url": "https://dane.site.ac-lille.fr/2026/11/23/salon-robotik-2026-une-immersion-au-coeur-des-innovations-pedagogiques-et-technologiques/",
+      "date": "2026-11-23",
+      "resume": "Compte rendu du salon Robotik 2026 consacré aux innovations pédagogiques et technologiques en robotique éducative (article repéré en page d'accueil, à relire avant usage).",
+      "rubrique": "News en bref",
+      "collecte": "chrome",
+      "nouveau_depuis_derniere_collecte": true
     }
   ],
   "sources_chrome": [
