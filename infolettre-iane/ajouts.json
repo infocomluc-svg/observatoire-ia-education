@@ -1,5 +1,42 @@
 {
-  "items": [],
+  "items": [
+    {
+      "rubrique": "a_programmer",
+      "rubrique_prevue": "actualites",
+      "edition_cible": "n°3 · janvier 2027",
+      "picto": "🖋️",
+      "titre": "Preuves et droit : le contrat signé à distance",
+      "source": "CREG Versailles",
+      "date": "2026-11-06",
+      "texte": "Retracer et conserver les échanges numériques devient un enjeu juridique concret. Économie-droit de terminale (contrat dématérialisé) et CEJM thème 4.",
+      "lien": "https://creg.ac-versailles.fr/preuves-et-droit-entre-conformite-et-contentieux-la-preuve-change-de-dimension",
+      "note": "Sujet reporté par Luc depuis le brouillon n°2 (17 déc. 2026) : à programmer dans le n°3 · janvier 2027, non traité dans le n°2, donc pas un doublon. Rubrique spéciale « a_programmer » pour ne pas s'afficher dans le n°2 ; à placer dans la rubrique indiquée par « rubrique_prevue »."
+    },
+    {
+      "rubrique": "a_programmer",
+      "rubrique_prevue": "actualites",
+      "edition_cible": "n°3 · janvier 2027",
+      "picto": "🎥",
+      "titre": "Rejeu de session : la CNIL encadre l'analyse du comportement des clients en ligne",
+      "source": "CNIL",
+      "date": "2026-11",
+      "texte": "Une recommandation sur les outils qui enregistrent la navigation des internautes. MSGN (traces numériques) et BTS NDRC-MCO (digitalisation de la relation client).",
+      "lien": "https://www.cnil.fr/fr/rejeu-de-session-recommandation",
+      "note": "Sujet reporté par Luc depuis le brouillon n°2 (17 déc. 2026) : à programmer dans le n°3 · janvier 2027, non traité dans le n°2, donc pas un doublon. Rubrique spéciale « a_programmer » pour ne pas s'afficher dans le n°2 ; à placer dans la rubrique indiquée par « rubrique_prevue »."
+    },
+    {
+      "rubrique": "a_programmer",
+      "rubrique_prevue": "agenda",
+      "edition_cible": "n°3 · janvier 2027",
+      "picto": "🎨",
+      "titre": "Concours « Créativité et citoyenneté numériques » (DRANE, académies d'Amiens et de Lille)",
+      "source": "DRANE de Lille",
+      "date": "2026-11-05",
+      "texte": "Réseaux sociaux, information, IA, inclusion, sobriété numérique : un concours pour faire réfléchir les élèves à leurs usages numériques. SGN de 1re, thème 2.",
+      "lien": "https://dane.site.ac-lille.fr/2026/11/05/concours-creativite-et-citoyennete-numeriques-donnez-la-parole-a-vos-eleves/",
+      "note": "Sujet reporté par Luc depuis le brouillon n°2 (17 déc. 2026) : à programmer dans le n°3 · janvier 2027, non traité dans le n°2, donc pas un doublon. Rubrique spéciale « a_programmer » pour ne pas s'afficher dans le n°2 ; à placer dans la rubrique indiquée par « rubrique_prevue »."
+    }
+  ],
   "sources": [
     {
       "famille": "Secondaire",
